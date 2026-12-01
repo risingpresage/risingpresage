@@ -1,8 +1,6 @@
-# Noor Mkdad
-
 I build inference kernels, schedulers, and the data systems around them.
 
-[Email](mailto:noorhayatywadam@gmail.com) · [Portfolio](https://noormkdad.com) · [AI systems resume](https://risingpresage.github.io/risingpresage/resume-systems.pdf) · [Backend/data resume](https://risingpresage.github.io/risingpresage/resume-backend.pdf) · [Solutions resume](https://risingpresage.github.io/risingpresage/resume-solutions.pdf) · [LinkedIn](https://linkedin.com/in/noor-mkdad-6b0a77293) · [stanzaapi.com](https://stanzaapi.com) · [Engineering notes](https://github.com/StanzaAPI/engineering-notes)
+[Portfolio](https://noormkdad.com) · [LinkedIn](https://linkedin.com/in/noor-mkdad-6b0a77293) · [stanzaapi.com](https://stanzaapi.com) · [Engineering notes](https://github.com/StanzaAPI/engineering-notes)
 
 **Open to** backend, systems, AI infrastructure, solutions engineering, and implementation / data-integration engineering roles. US remote or Orange County, CA.
 
